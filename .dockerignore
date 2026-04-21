@@ -1,0 +1,11 @@
+.git
+.idea
+node_modules
+vendor
+.env
+docker-compose.override.yml
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/testing/*
+storage/framework/views/*
